@@ -1,0 +1,126 @@
+.head{
+    background-color: lightgray;
+    /* border: 2px solid red; */
+}
+.head1{
+    display: inline-block;
+    padding: 20px;
+    padding-left: 20px;
+    /* border: 2px solid red; */
+    font-size: 20px;
+   
+}
+.head2{
+    display: inline-block;
+    margin-left: 40px;
+    padding: 20px;
+    padding-left: 800px;
+    /* border: 2px solid red; */
+    font-size: 20px;
+    
+}
+.container1{
+    width: 1250px;
+}
+img{
+    width: 100%;
+}
+.container2{
+    display: flex;
+    padding: 10px;
+    margin-top: 60px;
+    padding-bottom: 40px;
+}
+.class1{
+    display: flex;
+    margin-left: 20px;
+    width: 550px;
+    padding: 40px;
+    /* background-color: aquamarine; */
+}
+.class2{
+    display: flex;
+    flex-direction: column;
+    width: 550px;
+    padding-right: 70px;
+    /* border: 2px solid red; */
+}
+.class2 h1{
+    /* padding: 50px; */
+    padding-left: 120px;
+    margin: 50px;
+    /* border: 2px solid red; */
+    
+}
+.class2 h4{
+    font-size: 20px;
+    /* padding: 30px; */
+    padding-left: 190px; 
+    /* border: 2px solid red; */
+}
+.p1{
+   font-size: 20px;
+}
+.p2{
+    font-size: 20px;
+    color: #757575;
+}
+.img1{
+    opacity: 80%;
+    border-radius: 5px;
+}
+hr{
+    width: 1130px;
+}
+.container3{
+    display: flex;
+    margin-top: 40px;
+    padding-bottom: 50px;
+}
+.class3{
+    display: flex;
+    width: 550px;
+    flex-direction: column;
+    padding-left: 70px;
+}
+.class4{
+    display: flex;
+    width: 550px;
+    /* margin-right: 40px; */
+    padding: 50px;
+    padding-right: 90px;
+}
+.container3 h1{
+    padding-top: 40px;
+    padding-left: 180px;
+}
+.container3 span{
+    color: #757575;
+}
+.container4{
+    padding: 60px;
+    padding-left: 70px;
+    padding-right: 65px;
+}
+.container4 h1{
+    padding-top: 30px;
+    padding-bottom: 50px;
+}
+.container4 h3{
+    color: #607D8B;
+}
+ .input{
+    width:  1080px;
+    padding: 10px;
+    margin-top: 10px;
+    margin-bottom: 20px;
+ }
+ .submit{
+    width: 200px;
+    padding: 10px;
+ }
+ .container5{
+    background-color: #f1f1f1;
+    padding: 30px;
+    padding-left: 550px;
+ }
